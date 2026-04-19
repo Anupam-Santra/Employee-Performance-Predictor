@@ -1,0 +1,4 @@
+Employee,Prediction,Confidence (%),Prob_Low (%),Prob_High (%)
+EMP-1,High Performer,98.5,1.5,98.5
+EMP-2,Low Performer,97.21,97.21,2.79
+EMP-3,Low Performer,71.1,71.1,28.9

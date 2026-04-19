@@ -1,0 +1,5 @@
+Model,Accuracy,ROC-AUC,CV Accuracy
+Logistic Regression,0.995,0.9999,0.9850000000000001
+Random Forest,0.935,0.9834999999999999,0.8875
+Extra Trees,0.94,0.9823,0.9125
+Gradient Boosting,0.95,0.9881,0.90625
